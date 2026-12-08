@@ -1,0 +1,6 @@
+{
+  "name": "NEW WEATHER",
+  "description": "Your Weather, Your World. Real-time forecasts powered by Open-Meteo with hourly, 7-day, radar map, offline cache, and alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
