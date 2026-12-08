@@ -344,16 +344,18 @@ fun MapScreen(
                                         fontWeight = FontWeight.Bold,
                                         color = if (isActive) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface,
                                     )
-                                    if (isActive && uiState.forecast != null) {
-                                        Text(
-                                            text = WeatherMappers.formatTempShort(
-                                                uiState.forecast.current.temperatureC,
-                                                settings.temperatureUnit,
-                                            ),
-                                            style = MaterialTheme.typography.labelSmall,
-                                            fontWeight = FontWeight.Bold,
-                                            color = MaterialTheme.colorScheme.onPrimary,
-                                        )
+                                    if (isActive) {
+                                        uiState.forecast?.let { currentForecast ->
+                                            Text(
+                                                text = WeatherMappers.formatTempShort(
+                                                    currentForecast.current.temperatureC,
+                                                    settings.temperatureUnit,
+                                                ),
+                                                style = MaterialTheme.typography.labelSmall,
+                                                fontWeight = FontWeight.Bold,
+                                                color = MaterialTheme.colorScheme.onPrimary,
+                                            )
+                                        }
                                     }
                                 }
                             }

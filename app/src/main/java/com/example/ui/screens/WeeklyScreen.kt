@@ -335,7 +335,7 @@ private fun TemperatureRangeBar(
 private fun formatDayAndDate(dateIso: String, language: AppLanguage): Pair<String, String> {
     return try {
         val date = LocalDate.parse(dateIso)
-        val locale = if (language == AppLanguage.SINHALA) Locale("si", "LK") else Locale.ENGLISH
+        val locale = if (language == AppLanguage.SINHALA) Locale.forLanguageTag("si-LK") else Locale.ENGLISH
         val dayName = date.format(DateTimeFormatter.ofPattern("EEEE", locale))
         val shortDate = date.format(DateTimeFormatter.ofPattern("d MMM", Locale.ENGLISH))
         dayName to shortDate
